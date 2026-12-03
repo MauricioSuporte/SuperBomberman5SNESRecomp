@@ -1,0 +1,23 @@
+device: sdk_gphone64_x86_64 api 34 abi x86_64
+screen: Physical size: 1080x2400 Physical density: 420
+install: Success
+running after start: 3530
+focus after browse:   mCurrentFocus=Window{b94956d u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+placeholder in picker: not found
+joystick log: joysticks: 0
+imported: 0
+crash lines: 0
+running at end: 3530
+focus after openurl:   mCurrentFocus=Window{b94956d u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+installer confirm button: not found
+app: selftest: 341 bytes of commands
+app: update check failed (HTTP 403)
+app: selftest http GET status=200 bytes=29 body={"ok": true, "method": "GET"}
+app: selftest http PATCH status=200 bytes=31 body={"ok": true, "method": "PATCH"}
+app: selftest http POST status=200 bytes=30 body={"ok": true, "method": "POST"}
+app: selftest http GET status=403 bytes=278 body={"message":"API rate limit exceeded for 3.42.157.122. (But here's the good news:
+app: selftest openurl ok=1
+app: selftest install started=1 msg=Downloading the update... / Baixando a atualização...
+server saw: GET /echo/get 0B ct=- ua=True, PATCH /echo/patch 19B ct=application/json ua=True, POST /echo/post 20B ct=application/json ua=True
+apk downloads: 1
+package updated: no (lastUpdateTime=2026-12-0302:02:09 -> lastUpdateTime=2026-12-0302:02:09)

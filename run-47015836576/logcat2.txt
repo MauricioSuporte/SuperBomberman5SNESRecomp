@@ -1,0 +1,24 @@
+12-03 02:03:14.620  5282  5315 I SB5     : joysticks: 0
+12-03 02:03:14.634  5282  5315 I SB5     : selftest: 341 bytes of commands
+12-03 02:03:16.370  5282  5328 I SB5     : update check failed (HTTP 403)
+12-03 02:03:21.009  5282  5325 I SB5     : selftest http GET status=200 bytes=29 body={"ok": true, "method": "GET"}
+12-03 02:03:24.369  5282  5325 I SB5     : selftest http PATCH status=200 bytes=31 body={"ok": true, "method": "PATCH"}
+12-03 02:03:27.871  5282  5325 I SB5     : selftest http POST status=200 bytes=30 body={"ok": true, "method": "POST"}
+12-03 02:03:30.896  5282  5325 I SB5     : selftest http GET status=403 bytes=278 body={"message":"API rate limit exceeded for 3.42.157.122. (But here's the good news:
+12-03 02:03:33.937  5282  5325 I SB5     : selftest openurl ok=1
+12-03 02:03:36.938  5282  5325 I SB5     : selftest install started=1 msg=Downloading the update... / Baixando a atualização...
+12-03 02:03:38.579  5282  6019 I SB5     : update downloaded (14409028 bytes), install session committed
+12-03 02:03:38.795   522   592 E PackageInstallerSession: io.github.mauriciosuporte.sb5recomp drops manifest attribute android:installLocation in base.apk for io.github.mauriciosuporte.sb5recomp
+12-03 02:03:40.066   522  1867 I ActivityTaskManager: START u0 {act=android.content.pm.action.CONFIRM_INSTALL flg=0x2000001 pkg=com.google.android.packageinstaller cmp=com.google.android.packageinstaller/com.android.packageinstaller.PackageInstallerActivity (has extras)} with LAUNCH_MULTIPLE from uid 10094 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-03 02:03:40.182   522  1867 D CoreBackPreview: Window{e388a56 u0 com.google.android.packageinstaller/com.android.packageinstaller.PackageInstallerActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@39097c7, mPriority=0, mIsAnimationCallback=false}
+12-03 02:03:41.293   522  2607 I WindowManager: finishDrawing of orientation change: Window{e388a56 u0 com.google.android.packageinstaller/com.android.packageinstaller.PackageInstallerActivity} 392ms
+12-03 02:03:55.444  6414  6414 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 02:03:55.498  6414  6414 I AndroidRuntime: Using default boot image
+12-03 02:03:55.498  6414  6414 I AndroidRuntime: Leaving lock profiling enabled
+12-03 02:03:55.776  6414  6414 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 02:03:56.967  6414  6414 D AndroidRuntime: Shutting down VM
+12-03 02:03:58.036  6437  6437 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 02:03:58.041  6437  6437 I AndroidRuntime: Using default boot image
+12-03 02:03:58.041  6437  6437 I AndroidRuntime: Leaving lock profiling enabled
+12-03 02:03:58.192  6437  6437 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 02:03:59.293  6437  6437 D AndroidRuntime: Shutting down VM

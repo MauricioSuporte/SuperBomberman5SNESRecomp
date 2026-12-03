@@ -1,0 +1,187 @@
+12-03 02:02:09.931  1110  1110 I libc    : Requested dump for pid 1110 (droid.bluetooth)
+12-03 02:02:09.966   522  2224 V SplashScreenExceptionList: SplashScreen checking exception for package io.github.mauriciosuporte.sb5recomp (target sdk:34) -> false
+12-03 02:02:09.969   522  2224 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.mauriciosuporte.sb5recomp/.SB5Activity} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-03 02:02:09.969   831   866 V WindowManagerShell: Transition requested: android.os.BinderProxy@5e5ece5 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=io.github.mauriciosuporte.sb5recomp/.SB5Activity } baseActivity=ComponentInfo{io.github.mauriciosuporte.sb5recomp/io.github.mauriciosuporte.sb5recomp.SB5Activity} topActivity=ComponentInfo{io.github.mauriciosuporte.sb5recomp/io.github.mauriciosuporte.sb5recomp.SB5Activity} origActivity=null realActivity=ComponentInfo{io.github.mauriciosuporte.sb5recomp/io.github.mauriciosuporte.sb5recomp.SB5Activity} numActivities=1 lastActiveTime=45068 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@f31d3ba} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{296026b io.github.mauriciosuporte.sb5recomp.SB5Activity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-03 02:02:10.633   522   802 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='io.github.mauriciosuporte.sb5recomp, mAppProcessToken='null'}
+12-03 02:02:10.726  3530  3530 I porte.sb5recomp: Using CollectorTypeCC GC.
+12-03 02:02:10.726  3530  3530 W porte.sb5recomp: Unexpected CPU variant for x86: x86_64.
+12-03 02:02:10.726  3530  3530 W porte.sb5recomp: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-03 02:02:10.728  3530  3530 E porte.sb5recomp: Not starting debugger since process cannot load the jdwp agent.
+12-03 02:02:10.750   522   551 I ActivityManager: Start proc 3530:io.github.mauriciosuporte.sb5recomp/u0a192 for next-top-activity {io.github.mauriciosuporte.sb5recomp/io.github.mauriciosuporte.sb5recomp.SB5Activity}
+12-03 02:02:10.820   843   843 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: io.github.mauriciosuporte.sb5recomp, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-03 02:02:10.859   522  2051 D CoreBackPreview: Window{f0c9297 u0 Splash Screen io.github.mauriciosuporte.sb5recomp}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c463a15, mPriority=0, mIsAnimationCallback=false}
+12-03 02:02:11.069   831   866 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@1f50040, appThread = android.app.IApplicationThread$Stub$Proxy@ce4cb79, debugName = QuickstepLaunchHome }}
+12-03 02:02:11.077   522   539 V WindowManager: Sent Transition #7 createdAt=12-03 02:02:09.953 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=io.github.mauriciosuporte.sb5recomp/.SB5Activity } baseActivity=ComponentInfo{io.github.mauriciosuporte.sb5recomp/io.github.mauriciosuporte.sb5recomp.SB5Activity} topActivity=ComponentInfo{io.github.mauriciosuporte.sb5recomp/io.github.mauriciosuporte.sb5recomp.SB5Activity} origActivity=null realActivity=ComponentInfo{io.github.mauriciosuporte.sb5recomp/io.github.mauriciosuporte.sb5recomp.SB5Activity} numActivities=1 lastActiveTime=45068 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{463fdd Task{3dedb39 #8 type=standard A=10192:io.github.mauriciosuporte.sb5recomp}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{74cb752 io.github.mauriciosuporte.sb5recomp.SB5Activity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-03 02:02:11.077   522   539 V WindowManager:     info={id=7 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{463fdd Task{3dedb39 #8 type=standard A=10192:io.github.mauriciosuporte.sb5recomp}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x6ecc2fa sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 endFixedRotation=1},{WCT{RemoteToken{6f13a23 Task{93d2ce1 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xe272504 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-03 02:02:11.352  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, true)
+12-03 02:02:11.566  3530  3530 D nativeloader: Configuring clns-6 for other apk /data/app/~~vLm8v4eoZp7zZ4a30Dz7VQ==/io.github.mauriciosuporte.sb5recomp-m-vems7YnTfWW0PFTaXbXQ==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~vLm8v4eoZp7zZ4a30Dz7VQ==/io.github.mauriciosuporte.sb5recomp-m-vems7YnTfWW0PFTaXbXQ==/lib/x86_64:/data/app/~~vLm8v4eoZp7zZ4a30Dz7VQ==/io.github.mauriciosuporte.sb5recomp-m-vems7YnTfWW0PFTaXbXQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/io.github.mauriciosuporte.sb5recomp
+12-03 02:02:11.571  3530  3530 V GraphicsEnvironment: ANGLE GameManagerService for io.github.mauriciosuporte.sb5recomp: false
+12-03 02:02:11.571  3530  3530 V GraphicsEnvironment: io.github.mauriciosuporte.sb5recomp is not listed in per-application setting
+12-03 02:02:11.579   522   820 W ActivityManager: Receiver with filter android.content.IntentFilter@36f7934 already registered for pid 1083, callerPackage is com.google.android.apps.nexuslauncher
+12-03 02:02:11.637  1040  1040 D CarrierSvcBindHelper: onPackageAdded: io.github.mauriciosuporte.sb5recomp
+12-03 02:02:11.678   522   539 V WindowManager:     info={id=8 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{463fdd Task{3dedb39 #8 type=standard A=10192:io.github.mauriciosuporte.sb5recomp}}} m=CHANGE f=NONE p=WCT{RemoteToken{5c9286d DefaultTaskDisplayArea@105091886}} leash=Surface(name=Task=8)/@0x6ecc2fa sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:-1},{WCT{RemoteToken{5c9286d DefaultTaskDisplayArea@105091886}} m=CHANGE f=NONE p=WCT{RemoteToken{2459ca2 Display{#0 state=ON size=2400x1080 ROTATION_90}}} leash=Surface(name=DefaultTaskDisplayArea)/@0x8c7ed17 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:-1},{WCT{RemoteToken{2459ca2 Display{#0 state=ON size=2400x1080 ROTATION_90}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0xf069ecd sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:3}]}
+12-03 02:02:11.753  3530  3530 V SDL     : Device: emu64xa
+12-03 02:02:11.754  3530  3530 V SDL     : Model: sdk_gphone64_x86_64
+12-03 02:02:11.754  3530  3530 V SDL     : onCreate()
+12-03 02:02:11.780  3530  3530 V SDL     : nativeSetupJNI()
+12-03 02:02:11.784  3530  3530 V SDL     : AUDIO nativeSetupJNI()
+12-03 02:02:11.785  3530  3530 V SDL     : CONTROLLER nativeSetupJNI()
+12-03 02:02:11.835   522  2783 E ActivityManager: ANR in com.google.android.apps.nexuslauncher (com.google.android.apps.nexuslauncher/.NexusLauncherActivity)
+12-03 02:02:11.835   522  2783 E ActivityManager: Parent: com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+12-03 02:02:11.835   522  2783 E ActivityManager:   9.8% 1083/com.google.android.apps.nexuslauncher: 4.3% user + 5.4% kernel / faults: 19970 minor 342 major
+12-03 02:02:11.842   522  2783 E ActivityManager:   1.4% 1083/com.google.android.apps.nexuslauncher: 0% user + 1.4% kernel / faults: 6 minor
+12-03 02:02:11.842   522  2783 E ActivityManager:     1.4% 1145/launcher-loader: 1.4% user + 0% kernel
+12-03 02:02:11.843   522  2783 D ActivityManager: Completed ANR of com.google.android.apps.nexuslauncher in 8730ms, latency 66ms
+12-03 02:02:12.112  1083  1140 I ImeTracker: com.google.android.apps.nexuslauncher:22593cc3: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-03 02:02:12.116   522  2281 I ImeTracker: com.google.android.apps.nexuslauncher:22593cc3: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-03 02:02:12.167  3530  3530 V SDL     : onStart()
+12-03 02:02:12.172  3530  3530 V SDL     : onResume()
+12-03 02:02:12.172   522   540 D CoreBackPreview: Window{cf8affb u0 Application Not Responding: com.google.android.apps.nexuslauncher}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.WindowOnBackInvokedDispatcher$OnBackInvokedCallbackWrapper@ca51306, mPriority=0, mIsAnimationCallback=false}
+12-03 02:02:12.250  1040  1358 D ImsResolver: maybeAddedImsService, packageName: io.github.mauriciosuporte.sb5recomp
+12-03 02:02:12.449   522   901 D CoreBackPreview: Window{b3215af u0 io.github.mauriciosuporte.sb5recomp/io.github.mauriciosuporte.sb5recomp.SB5Activity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ff7581d, mPriority=0, mIsAnimationCallback=false}
+12-03 02:02:12.551  3530  3530 V SDL     : surfaceCreated()
+12-03 02:02:12.551  3530  3530 V SDL     : surfaceChanged()
+12-03 02:02:12.551  3530  3530 V SDL     : Window size: 2272x954
+12-03 02:02:12.551  3530  3530 V SDL     : Device size: 2400x1080
+12-03 02:02:12.713  3530  3675 V SDL     : Running main function SDL_main from library /data/app/~~vLm8v4eoZp7zZ4a30Dz7VQ==/io.github.mauriciosuporte.sb5recomp-m-vems7YnTfWW0PFTaXbXQ==/lib/x86_64/libmain.so
+12-03 02:02:12.713  3530  3675 V SDL     : nativeRunMain()
+12-03 02:02:12.948  1040  1040 D CarrierSvcBindHelper: onPackageModified: io.github.mauriciosuporte.sb5recomp
+12-03 02:02:12.948  3530  3675 E hidapi  : hid_init threw an exception: io.github.mauriciosuporte.sb5recomp: One of RECEIVER_EXPORTED or RECEIVER_NOT_EXPORTED should be specified when a receiver isn't being registered exclusively for system broadcasts
+12-03 02:02:13.222  1040  1358 D ImsResolver: maybeAddedImsService, packageName: io.github.mauriciosuporte.sb5recomp
+12-03 02:02:13.235  3530  3675 I SB5     : joysticks: 0
+12-03 02:02:13.403   522  2210 D CoreBackPreview: Window{de5e418 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@76129c4, mPriority=0, mIsAnimationCallback=false}
+12-03 02:02:13.739   522   896 D CoreBackPreview: Window{f0c9297 u0 Splash Screen io.github.mauriciosuporte.sb5recomp EXITING}: Setting back callback null
+12-03 02:02:13.750   522  2605 W InputManager-JNI: Input channel object 'f0c9297 Splash Screen io.github.mauriciosuporte.sb5recomp (client)' was disposed without first being removed with the input manager!
+12-03 02:02:13.752   522  1108 W InputManager-JNI: Input channel object 'f47362d com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)' was disposed without first being removed with the input manager!
+12-03 02:02:13.900  3530  3675 I SB5     : extracted 32 bundled files to /storage/emulated/0/Android/data/io.github.mauriciosuporte.sb5recomp/files
+12-03 02:02:13.925   522   539 I ActivityTaskManager: Displayed io.github.mauriciosuporte.sb5recomp/.SB5Activity for user 0: +3s690ms
+12-03 02:02:13.970  3530  3675 I SB5     : extracted 32 bundled files to /data/data/io.github.mauriciosuporte.sb5recomp/files
+12-03 02:02:14.214  3530  3675 V SDL     : setOrientation() requestedOrientation=6 width=2400 height=1080 resizable=true hint=LandscapeLeft LandscapeRight
+12-03 02:02:14.627  3530  3739 I SB5     : update check failed (HTTP 403)
+12-03 02:02:14.716  1083  1140 I ImeTracker: com.google.android.apps.nexuslauncher:2a46ceaf: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-03 02:02:14.721  3530  3530 V SDL     : surfaceChanged()
+12-03 02:02:14.721  3530  3530 V SDL     : Window size: 2400x1080
+12-03 02:02:14.721  3530  3530 V SDL     : Device size: 2400x1080
+12-03 02:02:14.730   522  2586 I ImeTracker: com.google.android.apps.nexuslauncher:2a46ceaf: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-03 02:02:15.609   522  1867 W PackageManager: Cannot suspend package "com.google.android.apps.nexuslauncher": contains the active launcher
+12-03 02:02:16.112  3530  3675 E BLASTBufferQueue: [SurfaceView[io.github.mauriciosuporte.sb5recomp/io.github.mauriciosuporte.sb5recomp.SB5Activity]#1](f:0,a:0) rejecting buffer:active_size=2400x1080, requested_size=2400x1080 buffer{size=2272x954 transform=0}
+12-03 02:02:16.161  1285  1285 D CellBroadcastReceiver: disable launcher activity: com.android.cellbroadcastreceiver.CellBroadcastListLauncherActivity
+12-03 02:02:18.149  1083  1098 I s.nexuslauncher: NativeAlloc concurrent copying GC freed 66030(2884KB) AllocSpace objects, 42(3212KB) LOS objects, 49% free, 6740KB/13MB, paused 49us,12us total 710.725ms
+12-03 02:02:18.733  2678  2714 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-03 02:02:18.733  2678  2714 W libc    : Access denied finding property "service.adb.tls.port"
+12-03 02:02:20.570  1459  3978 W libc    : Access denied finding property "ro.hardware.chipname"
+12-03 02:02:24.160  1643  1643 I AiAiEcho: AppFetcherImplV2 updateApps package:[io.github.mauriciosuporte.sb5recomp], userId:[0], reason:[package is added.].
+12-03 02:02:25.083  1643  1643 I AiAiEcho: AppFetcherImpl onPackageChanged io.github.mauriciosuporte.sb5recomp.
+12-03 02:02:25.084  1643  3497 I AiAiEcho: AppIndexer Package:[io.github.mauriciosuporte.sb5recomp] UserProfile:[0] Enabled:[true].
+12-03 02:02:25.084  1643  3497 I AiAiEcho: AppFetcherImplV2 updateApps package:[io.github.mauriciosuporte.sb5recomp], userId:[0], reason:[package is updated.].
+12-03 02:02:26.323  1041  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-03 02:02:26.469  1083  1083 W s.nexuslauncher: Long monitor contention with owner launcher-loader (1145) at boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long)(MessageQueue.java:600) waiters=0 in android.os.Message android.os.MessageQueue.next() for 563ms
+12-03 02:02:26.469  1083  1103 W s.nexuslauncher: Long monitor contention with owner launcher-loader (1145) at boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long)(MessageQueue.java:600) waiters=1 in boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long) for 363ms
+12-03 02:02:26.867  1041  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-03 02:02:26.948  1041  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-03 02:02:28.687  1041  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-03 02:02:28.688  1041  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-03 02:02:28.860  1413  4346 I FontLog : Package io.github.mauriciosuporte.sb5recomp has no metadata [CONTEXT service_id=132 ]
+12-03 02:02:28.916  1459  3339 I BlockstoreStorage: Clearing Blockstore Data for package io.github.mauriciosuporte.sb5recomp [CONTEXT service_id=258 ]
+12-03 02:02:29.177  1041  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-03 02:02:29.233  1041  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-03 02:02:29.901  2678  3088 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-03 02:02:29.901  2678  3088 W libc    : Access denied finding property "service.adb.tls.port"
+12-03 02:02:31.190  2678  3391 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-03 02:02:31.190  2678  3391 W libc    : Access denied finding property "service.adb.tls.port"
+12-03 02:02:32.703  4251  4287 W SQLiteLog: (28) double-quoted string literal: "com.google.android.apps.nexuslauncher"
+12-03 02:02:32.739  4251  4287 W IndexDataConverter: Skipping index for null-key item IndexData.Builder {title: null,package: com.google.android.apps.nexuslauncher}
+12-03 02:02:34.504  1459  3126 W libc    : Access denied finding property "ro.hardware.chipname"
+12-03 02:02:34.798  4607  4607 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 02:02:34.857  4607  4607 I AndroidRuntime: Using default boot image
+12-03 02:02:34.857  4607  4607 I AndroidRuntime: Leaving lock profiling enabled
+12-03 02:02:35.333  4607  4607 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-03 02:02:35.334  4607  4607 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-03 02:02:35.334  4607  4607 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-03 02:02:35.341  4607  4607 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 02:02:35.522  2678  3391 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-03 02:02:35.522  2678  3391 W libc    : Access denied finding property "service.adb.tls.port"
+12-03 02:02:35.893  1459  3340 W libc    : Access denied finding property "ro.hardware.chipname"
+12-03 02:02:36.720  4607  4607 D AndroidRuntime: Shutting down VM
+12-03 02:02:36.739  2678  3391 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-03 02:02:36.739  2678  3391 W libc    : Access denied finding property "service.adb.tls.port"
+12-03 02:02:37.072  2678  3088 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-03 02:02:37.072  2678  3088 W libc    : Access denied finding property "service.adb.tls.port"
+12-03 02:02:39.637  2678  3391 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-03 02:02:39.637  2678  3391 W libc    : Access denied finding property "service.adb.tls.port"
+12-03 02:02:41.192  2678  2714 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-03 02:02:41.192  2678  2714 W libc    : Access denied finding property "service.adb.tls.port"
+12-03 02:02:42.620  2678  2803 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-03 02:02:42.620  2678  2803 W libc    : Access denied finding property "service.adb.tls.port"
+12-03 02:02:43.259  1041  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-03 02:02:43.392  1041  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-03 02:02:43.442  1041  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-03 02:02:45.026  2678  2803 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-03 02:02:45.033  2678  2803 W libc    : Access denied finding property "service.adb.tls.port"
+12-03 02:02:45.407  2678  2803 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-03 02:02:45.421  2678  2803 W libc    : Access denied finding property "service.adb.tls.port"
+12-03 02:02:47.614  1083  1098 I s.nexuslauncher: Background young concurrent copying GC freed 74134(2512KB) AllocSpace objects, 35(3312KB) LOS objects, 42% free, 7740KB/13MB, paused 25us,12us total 340.898ms
+12-03 02:02:48.738  2678  2803 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-03 02:02:48.761  2678  2803 W libc    : Access denied finding property "service.adb.tls.port"
+12-03 02:02:49.478  2678  3807 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-03 02:02:49.486  2678  3807 W libc    : Access denied finding property "service.adb.tls.port"
+12-03 02:02:51.568  4972  4972 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 02:02:51.582  4972  4972 I AndroidRuntime: Using default boot image
+12-03 02:02:51.582  4972  4972 I AndroidRuntime: Leaving lock profiling enabled
+12-03 02:02:51.997  4972  4972 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-03 02:02:52.004  4972  4972 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-03 02:02:52.004  4972  4972 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-03 02:02:52.006  4972  4972 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 02:02:53.126  4972  4972 D AndroidRuntime: Shutting down VM
+12-03 02:02:53.439  1083  1098 I s.nexuslauncher: Background concurrent copying GC freed 112345(4015KB) AllocSpace objects, 38(3232KB) LOS objects, 49% free, 6260KB/12MB, paused 31us,7us total 101.352ms
+12-03 02:02:54.283  5002  5002 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 02:02:54.287  5002  5002 I AndroidRuntime: Using default boot image
+12-03 02:02:54.287  5002  5002 I AndroidRuntime: Leaving lock profiling enabled
+12-03 02:02:54.531  5002  5002 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-03 02:02:54.543  5002  5002 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-03 02:02:54.543  5002  5002 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-03 02:02:54.544  5002  5002 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 02:02:55.700  5002  5002 D AndroidRuntime: Shutting down VM
+12-03 02:02:56.794  5020  5020 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 02:02:56.799  5020  5020 I AndroidRuntime: Using default boot image
+12-03 02:02:56.801  5020  5020 I AndroidRuntime: Leaving lock profiling enabled
+12-03 02:02:57.053  5020  5020 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-03 02:02:57.059  5020  5020 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-03 02:02:57.059  5020  5020 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-03 02:02:57.060  5020  5020 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 02:02:58.121  5020  5020 D AndroidRuntime: Shutting down VM
+12-03 02:02:59.173  5062  5062 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 02:02:59.181  5062  5062 I AndroidRuntime: Using default boot image
+12-03 02:02:59.182  5062  5062 I AndroidRuntime: Leaving lock profiling enabled
+12-03 02:02:59.359  5062  5062 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-03 02:02:59.367  5062  5062 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-03 02:02:59.367  5062  5062 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-03 02:02:59.368  5062  5062 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 02:02:59.739   522   522 V NotificationListeners: enabling notification listener for 0: ComponentInfo{com.google.android.apps.nexuslauncher/com.android.launcher3.notification.NotificationListener}
+12-03 02:02:59.739   522   522 V NotificationListeners: Not registering ComponentInfo{com.google.android.apps.nexuslauncher/com.android.launcher3.notification.NotificationListener} is already bound
+12-03 02:03:00.421  5062  5062 D AndroidRuntime: Shutting down VM
+12-03 02:03:01.520  5100  5100 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 02:03:01.525  5100  5100 I AndroidRuntime: Using default boot image
+12-03 02:03:01.525  5100  5100 I AndroidRuntime: Leaving lock profiling enabled
+12-03 02:03:01.689  5100  5100 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-03 02:03:01.689  5100  5100 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-03 02:03:01.689  5100  5100 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-03 02:03:01.692  5100  5100 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 02:03:02.751  5100  5100 D AndroidRuntime: Shutting down VM
+12-03 02:03:02.773  5100  5119 I AndroidRuntime: NOTE: attach of thread 'binder:5100_3' failed
+12-03 02:03:03.929  5124  5124 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 02:03:03.943  5124  5124 I AndroidRuntime: Using default boot image
+12-03 02:03:03.943  5124  5124 I AndroidRuntime: Leaving lock profiling enabled
+12-03 02:03:04.220  5124  5124 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-03 02:03:04.225  5124  5124 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-03 02:03:04.226  5124  5124 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-03 02:03:04.227  5124  5124 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 02:03:05.311  5124  5124 D AndroidRuntime: Shutting down VM
+12-03 02:03:06.384  5146  5146 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 02:03:06.399  5146  5146 I AndroidRuntime: Using default boot image
+12-03 02:03:06.401  5146  5146 I AndroidRuntime: Leaving lock profiling enabled
+12-03 02:03:06.591  5146  5146 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-03 02:03:06.591  5146  5146 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-03 02:03:06.591  5146  5146 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-03 02:03:06.592  5146  5146 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 02:03:07.679  5146  5146 D AndroidRuntime: Shutting down VM
