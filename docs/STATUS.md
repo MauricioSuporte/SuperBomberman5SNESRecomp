@@ -1,5 +1,21 @@
 # Super Bomberman 5: estado do protótipo
 
+## Unreleased — 2026-12-02: LAN/Direct IP rooms with many mods (issue #10)
+
+- Report (v3.2.2, Windows 10): Direct IP refused Play with `Lobby error: mod_set_mismatch` with the same mods on both
+  sides, the lobby's mod list was empty, and only an all-mods-off room started.
+- Cause: the LAN/Direct IP room carried the host's effective mod set in a 512-byte field (`RNET_LAN_LOBBY_MOD_SET_MAX`).
+  Every Super Bomberman 5 mod on is about 800 bytes of feature lines, so `fill_lan_mod_set` published
+  `(plan-too-large)`: no package rows for the lobby list, and `room_mods_ready` refused on host and guest. The online
+  lobby path already had the compact `~` form (v2.5.7/v2.5.8); LAN never used it.
+- Fix: recomp-net fork `17da428` raises the LAN field to 1536 bytes (the largest JOIN_OK still fits the 2048-byte
+  Direct IP datagram); recomp-ui fork `18fa1cf` builds one plan row per package from the LAN field and stores a set
+  over 512 bytes in the compact form, which expands back to the exact text.
+- Evidence: `lan_rematch_test` (CAPS over UDP loopback with a 1,200+ byte set), `lan_lobby_test` and
+  `netplay_host_test` (new case: 18 lines, 17 packages, a two-feature package and options; exact round trip) built
+  with gcc 13 under WSL Ubuntu and pass. Not yet built with the Windows toolchain and not run in a real two-PC
+  Direct IP match.
+
 ## v3.2.2 — 2026-11-08: launcher pads, outdated netplay lock, live rooms, Android sign-in
 
 - Two Xbox 360 Wireless pads: the controller list showed "2 visible items with conflicting ID" (Dear ImGui) and the second pad could not be chosen. Their GUIDs differ but the name is the same; the "(2)" suffix only covered pads sharing a GUID (two DualSense). Entries are now numbered by label and each has its own ImGui ID (recomp-ui `draw_source_selectables`). Any pair of identical-name pads benefits. Compiled on Linux; not tried with real pads here.
