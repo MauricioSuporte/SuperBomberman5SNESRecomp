@@ -54,7 +54,7 @@ An unofficial, noncommercial **Super Bomberman 5** port for PC and Android built
 
 ### Supported ROM
 
-Compatibility is decided by hash, not filename. The supported version is **Super Bomberman 5 (USA)** (`Super Bomberman 5 (USA).sfc`); its internal header still carries the Japanese region byte, so tools may label it JPN. Other revisions and translations are not qualified. [rom_identity.txt](rom_identity.txt) is authoritative; no ROM links are provided.
+Compatibility is decided by hash, not filename. The supported version is **Super Bomberman 5 (USA)** (`Super Bomberman 5 (USA).sfc`); its internal header still carries the Japanese region byte, so tools may label it JPN. Other revisions and translations are not qualified. [rom_identity.txt](rom_identity.txt) is authoritative; no ROM downloads are provided.
 
 | Identity | Value |
 |---|---|
@@ -62,6 +62,17 @@ Compatibility is decided by hash, not filename. The supported version is **Super
 | Mapping / ROM / SRAM | Fast HiROM / 4 MiB / 8 KiB |
 | CRC32 | `c25ab56a` |
 | SHA-256 | `5251e6491872dc51879b630a34d76a92e29ea0c39026c4f8773c1fe006d047c4` |
+
+#### How to obtain a legitimate copy of the ROM
+
+The ROM is included in **Super Bomberman Collection** on Steam. Community-documented extraction steps (suggested in [issue #9](https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp/issues/9); not tested by the maintainer):
+
+1. Purchase [Super Bomberman Collection on Steam](https://store.steampowered.com/app/3756010/SUPER_BOMBERMAN_COLLECTION/).
+2. Use [UABEA](https://github.com/nesrak1/UABEA/releases) to open `<install directory>/Super Bomberman Collection/SUPER BOMBERMAN COLLECTION_Data/sharedassets2.assets` and extract `sb5_build_us_native`.
+3. Use a hex editor to delete the first 28 bytes of `sb5_build_us_native` (why 28 bytes: [extraction script](https://raw.githubusercontent.com/farmerbb/RED-Project/refs/heads/master/ROM%20Extraction/super-bomberman-extract.sh), [discussion](https://github.com/farmerbb/RED-Project/issues/274#issuecomment-3988747705)).
+4. Rename `sb5_build_us_native` to `Super Bomberman 5 (USA).sfc`.
+
+Check that the resulting file matches the SHA-256 above; only that exact image is supported.
 
 ### Mods
 
@@ -173,6 +184,17 @@ Thanks to Matthew Stanley and the RetroPorting ToolKit contributors for SNESReco
 ### ROM compatível
 
 A compatibilidade é definida pelo hash da tabela em [Supported ROM](#supported-rom), não pelo nome do arquivo. A versão suportada é **Super Bomberman 5 (USA)** (`Super Bomberman 5 (USA).sfc`); o cabeçalho interno ainda traz o byte de região japonês, por isso algumas ferramentas a chamam de JPN. Outras revisões e traduções não foram qualificadas. Nenhuma ROM acompanha o projeto.
+
+#### Como obter uma cópia legítima da ROM
+
+A ROM faz parte do **Super Bomberman Collection** na Steam. Passos de extração documentados pela comunidade (sugeridos na [issue #9](https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp/issues/9); não testados pelo mantenedor):
+
+1. Compre o [Super Bomberman Collection na Steam](https://store.steampowered.com/app/3756010/SUPER_BOMBERMAN_COLLECTION/).
+2. Use o [UABEA](https://github.com/nesrak1/UABEA/releases) para abrir `<pasta de instalação>/Super Bomberman Collection/SUPER BOMBERMAN COLLECTION_Data/sharedassets2.assets` e extrair `sb5_build_us_native`.
+3. Com um editor hexadecimal, apague os primeiros 28 bytes de `sb5_build_us_native` (por que 28 bytes: [script de extração](https://raw.githubusercontent.com/farmerbb/RED-Project/refs/heads/master/ROM%20Extraction/super-bomberman-extract.sh), [discussão](https://github.com/farmerbb/RED-Project/issues/274#issuecomment-3988747705)).
+4. Renomeie `sb5_build_us_native` para `Super Bomberman 5 (USA).sfc`.
+
+Confira se o arquivo resultante tem o SHA-256 da tabela em [Supported ROM](#supported-rom); só essa imagem exata é suportada.
 
 ### Mods
 
