@@ -48,6 +48,10 @@ Windows and Linux players see each other's rooms. Every netplay session selects 
 desynced from frame 330 before that, and stay identical with it (see docs/STATUS.md). **Sign in with Discord**
 opens the system browser (recomp-net `rnet_open_url` through `SDL_OpenURL`).
 
+Player name tags and the room's chat lines are drawn over the game as on PC (snesrecomp fork
+`SdlRenderer_DrawChat`; Android presents through the SDL renderer, where they were compiled out up to v3.2.2).
+There is no chat bar to type in on the phone.
+
 ### Boss Rush ranking
 
 Requests go through `SB5Activity.sb5Http` (HttpURLConnection, the same User-Agent and JSON bodies as the PC's
@@ -146,6 +150,9 @@ O APK usa a mesma versão de lobby da versão de PC da release (sem sufixo `-and
 Windows e Linux veem as salas uns dos outros. Toda sessão de netplay desliga o código AOT em todas as plataformas
 (`Sb5NetplayInterpreterOnly`): sem isso um PC com AOT e um peer só-interpretador dessincronizavam a partir do quadro
 330; com isso ficam idênticos (ver docs/STATUS.md). **Sign in with Discord** abre o navegador do sistema.
+
+Os nomes dos jogadores e as mensagens do chat da sala aparecem sobre o jogo como no PC (até a v3.2.2 esse desenho
+ficava fora do build Android). Não há barra para digitar no chat pelo celular.
 
 ### Ranking do Boss Rush
 

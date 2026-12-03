@@ -1,5 +1,17 @@
 # Super Bomberman 5: estado do protótipo
 
+## Unreleased — 2026-12-02: name tags on Android
+
+- Report (Discord, Android online Battle, two humans + two COM): no player names above the bombers.
+- Cause: `name_tags.c` computes the tags on every platform, but the snesrecomp host draws them (and chat lines) only
+  in `SdlRenderer_DrawChat` / the OpenGL window overlay, and the SDL path was wrapped in `!defined(__ANDROID__)` since
+  the chat landed (2026-10-22). Android always presents through the SDL renderer, so nothing was drawn.
+- Fix: snesrecomp fork `host_main.c` draws the overlay in the SDL renderer on Android too (before the touch pad). The
+  font is found as `assets/fonts/LatoLatin-*.ttf` relative to the app's external storage, where the bundle is extracted
+  and the working directory points.
+- Evidence: none at runtime yet; not built for Android here (no NDK on this machine). Needs an APK build and an online
+  match on a phone.
+
 ## Unreleased — 2026-12-02: LAN/Direct IP rooms with many mods (issue #10)
 
 - Report (v3.2.2, Windows 10): Direct IP refused Play with `Lobby error: mod_set_mismatch` with the same mods on both
