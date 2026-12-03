@@ -1,0 +1,24 @@
+12-03 02:03:25.446  5465  5511 I SB5     : joysticks: 0
+12-03 02:03:25.450  5465  5511 I SB5     : selftest: 341 bytes of commands
+12-03 02:03:25.880  5465  5525 I SB5     : update check: local=3.2.3 latest=3.2.2 newer=0 apk=https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp/releases/download/v3.2.2/superbomberman5-3.2.2-android.apk
+12-03 02:03:31.617  5465  5524 I SB5     : selftest http GET status=200 bytes=29 body={"ok": true, "method": "GET"}
+12-03 02:03:34.685  5465  5524 I SB5     : selftest http PATCH status=200 bytes=31 body={"ok": true, "method": "PATCH"}
+12-03 02:03:37.724  5465  5524 I SB5     : selftest http POST status=200 bytes=30 body={"ok": true, "method": "POST"}
+12-03 02:03:40.783  5465  5524 I SB5     : selftest http GET status=200 bytes=11242 body={"url":"https://api.github.com/repos/MauricioSuporte/SuperBomberman5SNESRecomp/r
+12-03 02:03:43.824  5465  5524 I SB5     : selftest openurl ok=1
+12-03 02:03:46.834  5465  5524 I SB5     : selftest install started=1 msg=Downloading the update... / Baixando a atualização...
+12-03 02:03:49.466   520   593 E PackageInstallerSession: io.github.mauriciosuporte.sb5recomp drops manifest attribute android:installLocation in base.apk for io.github.mauriciosuporte.sb5recomp
+12-03 02:03:49.474  5465  6109 I SB5     : update downloaded (14409028 bytes), install session committed
+12-03 02:03:50.871   520  2650 I ActivityTaskManager: START u0 {act=android.content.pm.action.CONFIRM_INSTALL flg=0x2000001 pkg=com.google.android.packageinstaller cmp=com.google.android.packageinstaller/com.android.packageinstaller.PackageInstallerActivity (has extras)} with LAUNCH_MULTIPLE from uid 10093 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-03 02:03:51.063   520   989 D CoreBackPreview: Window{b75ae1d u0 com.google.android.packageinstaller/com.android.packageinstaller.PackageInstallerActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a37f263, mPriority=0, mIsAnimationCallback=false}
+12-03 02:03:52.727   520  2280 I WindowManager: finishDrawing of orientation change: Window{b75ae1d u0 com.google.android.packageinstaller/com.android.packageinstaller.PackageInstallerActivity} 424ms
+12-03 02:04:06.717  6539  6539 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 02:04:06.773  6539  6539 I AndroidRuntime: Using default boot image
+12-03 02:04:06.773  6539  6539 I AndroidRuntime: Leaving lock profiling enabled
+12-03 02:04:07.311  6539  6539 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 02:04:08.603  6539  6539 D AndroidRuntime: Shutting down VM
+12-03 02:04:09.858  6784  6784 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-03 02:04:09.863  6784  6784 I AndroidRuntime: Using default boot image
+12-03 02:04:09.863  6784  6784 I AndroidRuntime: Leaving lock profiling enabled
+12-03 02:04:10.156  6784  6784 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-03 02:04:11.522  6784  6784 D AndroidRuntime: Shutting down VM
