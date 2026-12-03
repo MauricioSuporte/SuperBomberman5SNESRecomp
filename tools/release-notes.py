@@ -1275,6 +1275,15 @@ if version in ('2.0.1', '2.0.2'):
 # From v2.0.3 on, each version lists only what is new in it. The full notes add
 # the install/upgrade paragraph; --whats-new (the Discord announcement) does not.
 WHATS_NEW = {
+    '3.2.3': (
+'''- **Fix: LAN / Direct IP with mods.** With many mods on, Play failed with `Lobby error: mod_set_mismatch` even when both players had the same mods, and the room's mod list was empty; only rooms with every mod off started. The host's mod configuration now reaches the guest whole ([#10](https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp/issues/10)).
+- **Fix: player names on Android.** In online matches the phone now shows each player's name above their bomber, and the room's chat lines, as on PC (typing in the chat is still PC only).
+- The README explains how to get the ROM from Super Bomberman Collection on Steam ([#9](https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp/issues/9)).
+- Everyone in an online or LAN room needs v3.2.3.''',
+'''- **Correção: LAN / IP direto com mods.** Com muitos mods ligados, o Play falhava com `Lobby error: mod_set_mismatch` mesmo com os dois jogadores usando os mesmos mods, e a lista de mods da sala aparecia vazia; só salas com todos os mods desligados começavam. Agora a configuração de mods do anfitrião chega inteira ao convidado ([#10](https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp/issues/10)).
+- **Correção: nomes dos jogadores no Android.** Nas partidas online o celular agora mostra o nome de cada jogador acima do seu bomber, e as mensagens do chat da sala, como no PC (digitar no chat continua só no PC).
+- O README explica como obter a ROM pelo Super Bomberman Collection da Steam ([#9](https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp/issues/9)).
+- Todos na sala online ou LAN precisam da v3.2.3.'''),
     '3.2.2': (
 '''- **Fix: two identical controllers** (for example two Xbox 360 Wireless Controllers) can now both be chosen in the launcher; the list showed a "conflicting ID" error before.
 - **Netplay: rooms in a match** are marked **[In match]** in the room list, and whoever enters one is told they play from the next match (the host needs v3.2.2).

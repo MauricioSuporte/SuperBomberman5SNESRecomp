@@ -1,6 +1,6 @@
 # Super Bomberman 5: estado do protótipo
 
-## Unreleased — 2026-12-02: name tags on Android
+## v3.2.3 — 2026-12-02: name tags on Android
 
 - Report (Discord, Android online Battle, two humans + two COM): no player names above the bombers.
 - Cause: `name_tags.c` computes the tags on every platform, but the snesrecomp host draws them (and chat lines) only
@@ -12,7 +12,7 @@
 - Evidence: none at runtime yet; not built for Android here (no NDK on this machine). Needs an APK build and an online
   match on a phone.
 
-## Unreleased — 2026-12-02: LAN/Direct IP rooms with many mods (issue #10)
+## v3.2.3 — 2026-12-02: LAN/Direct IP rooms with many mods (issue #10)
 
 - Report (v3.2.2, Windows 10): Direct IP refused Play with `Lobby error: mod_set_mismatch` with the same mods on both
   sides, the lobby's mod list was empty, and only an all-mods-off room started.
